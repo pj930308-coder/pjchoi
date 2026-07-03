@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" aria-hidden="true">
+  <!-- 0½: ´P´ ¬4ä -->
+  <rect width="800" height="600" fill="#0a0f1e"/>
+  <!-- =8 [ -->
+  <rect x="520" y="80" width="200" height="280" rx="4" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="540" y="100" width="160" height="240" fill="url(#windowGlow)"/>
+  <!-- EÁ äèã -->
+  <rect x="80" y="380" width="320" height="8" rx="2" fill="#1e293b"/>
+  <rect x="100" y="320" width="60" height="60" rx="4" fill="#1a2236" stroke="#2a3548"/>
+  <rect x="180" y="340" width="80" height="40" rx="4" fill="#1a2236" stroke="#2a3548"/>
+  <!-- 8  È œ -->
+  <rect x="380" y="180" width="120" height="320" rx="6" fill="#1a2236" stroke="#475569" stroke-width="2"/>
+  <rect x="392" y="192" width="96" height="296" rx="4" fill="url(#doorLight)"/>
+  <circle cx="460" cy="340" r="5" fill="#f59e0b"/>
+  <!-- x< äèã -->
+  <ellipse cx="300" cy="480" rx="40" ry="8" fill="#0a0f1e" opacity="0.5"/>
+  <circle cx="300" cy="360" r="28" fill="#334155"/>
+  <path d="M272 400 Q300 380 328 400 L340 480 L260 480 Z" fill="#334155"/>
+  <!-- xL )¥ T´\ -->
+  <path d="M340 400 L370 400 M360 390 L370 400 L360 410" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  <!-- È½ [ -->
+  <ellipse cx="440" cy="340" rx="80" ry="120" fill="url(#dawnGlow)" opacity="0.6"/>
+  <!-- Ä/lÝ ìx¸ -->
+  <circle cx="650" cy="120" r="2" fill="#fbbf24" opacity="0.6"/>
+  <circle cx="700" cy="180" r="1.5" fill="#fbbf24" opacity="0.4"/>
+  <circle cx="620" cy="200" r="1" fill="#fbbf24" opacity="0.5"/>
+  <defs>
+    <linearGradient id="windowGlow" x1="540" y1="100" x2="700" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e3a5f"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="doorLight" x1="392" y1="192" x2="488" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fbbf24" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#fb923c" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="dawnGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#fbbf24" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
